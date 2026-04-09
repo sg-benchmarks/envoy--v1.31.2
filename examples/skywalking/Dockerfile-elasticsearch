@@ -1,1 +1,1 @@
-FROM elasticsearch:8.14.3@sha256:1ddbb1ae0754278f3ab53edc24fcc5c790ebc2422cc47abea760b24abee2d88a
+FROM elasticsearch:9.3.3@sha256:afbc1f1435483cd8bd201329a7250bb779f587ba199d34aec167088309cebfca
